@@ -13,7 +13,7 @@ source:
   sha256: 753f32c1e30044be85e9c7a126d30f231520c5fdc7a558bf48c369392c247681
 
 build:
-  number: 3
+  number: 4
   skip: match(python, "<3.10") or win
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
